@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إلى خوخة.. نور عيني ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&family=Amiri:ital@1&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        <div class="photo-section">
+            <div class="frame frame-1">
+                <img src="photo1.jpg" alt="Our Memory 1">
+            </div>
+            <div class="frame frame-2">
+                <img src="photo2.jpg" alt="Our Memory 2">
+            </div>
+            <div class="frame frame-3">
+                <img src="photo3.jpg" alt="Our Memory 3">
+            </div>
+        </div>
+
+        <h1 class="main-title">وحشتيني جداً.. 🍑</h1>
+        
+        <div id="startSection">
+            <p class="instruction">عارف إنك بعيدة.. بس قلبي عندك. دوسي على القلب ده</p>
+            <button class="heart-btn" onclick="openSurprise()">❤️</button>
+        </div>
+
+        <div id="messageArea" class="hidden">
+            <div class="letter-box">
+                <p class="text-line">عاوز أقولك إنك وحشتيني جداً جداً.. </p>
+                <p class="text-line">عيد ميلادك السنة دي جيه وأنا مش جنبك، وكان نفسي بجد أكون معاكي ونحتفل سوا وأعملك أحسن عيد ميلاد في الدنيا.</p>
+                <p class="text-line highlight">كل سنة وإنتي طيبة يا نور عيني، يا بنتي وكل حاجة ليا..</p>
+                <p class="text-line">هتفضلي دايما شخصي المفضل اللي دخل القلب ومستحيل يخرج منه أبداً.</p>
+                <p class="text-line">مهما كانت المسافات بينا، روحك دايماً معايا، وكل يوم بيكبر حبي ليكي أكتر.</p>
+                <p class="text-line">بتمنى لك سنة جميلة شبه قلبك، تحقق كل اللي بتحلمي بيه، وتفضلي دايماً منورة حياتي بضحكتك اللي بتديني أمل.</p>
+                <p class="text-line signature">وحشتيني فوق ما تتخيلي.. <br> عبد الرحمن</p>
+            </div>
+            <div class="floating-hearts">💖 ✨ 💖</div>
+        </div>
+    </div>
+
+    <audio id="romanticSong">
+        <source src="music.mp3" type="audio/mpeg">
+    </audio>
+
+    <script>
+        function openSurprise() {
+            var music = document.getElementById('romanticSong');
+            music.play();
+
+            document.getElementById('startSection').style.display = 'none';
+            var messageArea = document.getElementById('messageArea');
+            messageArea.classList.remove('hidden');
+            messageArea.classList.add('fade-in');
+        }
+    </script>
+</body>
+</html>
